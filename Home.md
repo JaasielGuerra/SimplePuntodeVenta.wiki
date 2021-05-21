@@ -1,1 +1,15 @@
-Welcome to the SimplePuntodeVenta wiki!
+# ` `******UNIVERSIDAD MARIANO GALVEZ DE GUATEMALA, SEDE ZACAPA****** 
+#
+# ***ALUMNO: JEFRY SIGIFREDO CALDERON CASTAÑEDA***
+#
+# ***CARNET: 1190-18-10554*** 
+#
+# Proyecto de analisis de sistemas
+#
+# ***CARRERA: INGENIERIA EN SISTEMAS Y CIENCIAS DE COMPUTACION***
+#
+# ***CURSO: ANALISIS DE SISTEMAS ***
+# ` `***CATEDRATICO: ING. ESTUARDO ALBERTO VILLATORO GOMEZ***
+#
+# ` `***29/05/2021***
+#
