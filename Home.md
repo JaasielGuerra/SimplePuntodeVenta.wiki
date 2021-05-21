@@ -1,8 +1,8 @@
 # ` `******UNIVERSIDAD MARIANO GALVEZ DE GUATEMALA, SEDE ZACAPA****** 
 #
-# ***ALUMNO: JAASIEL EBIEZER GUERRA***
+# ***ALUMNO: JAASIEL EBIEZER GUERRA GONZALEZ***
 #
-# ***CARNET: 1190-18-10554*** 
+# ***CARNET: 1190-18-21033*** 
 #
 # Proyecto de analisis de sistemas
 #
