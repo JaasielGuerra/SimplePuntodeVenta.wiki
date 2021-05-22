@@ -3,7 +3,7 @@
 
 **Introduccion**
 #
-Este documentos presenta el análisis que se a desarrollado para la aplicación de control de inventario donde se puede llevar el control del producto ingresado, poder llevar una bitácora del inventario y poder llevar un control de los usuarios, reportes de ventas de los empleados para un mejor manejo del sistema.
+Este documentos presenta el análisis que se a desarrollado para la aplicación de control de inventario donde se puede llevar el control del producto ingresado, poder llevar una bitácora del inventario, control de los usuarios, reportes de ventas de los empleados para un mejor manejo de los procesos.
 
 #
 **Propósito del proyecto**
