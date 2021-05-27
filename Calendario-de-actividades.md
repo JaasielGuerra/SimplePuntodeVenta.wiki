@@ -20,6 +20,9 @@
 |  Sprint#2 22/05/2021	| [Venta al contado](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/10)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.6.png)	|
 |  Sprint#2 22/05/2021	| [CRUD clientes ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/9)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.7.png)	|
 |  Sprint#2 22/05/2021	| [Modulo inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/8)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.8.png)	|
+|  Sprint#3 29/05/2021	| [Modulo de servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/18)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.1.png)	|
+|  Sprint#3 29/05/2021	| [Manejo compras crédito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/17)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.2.png)	|
+|  Sprint#3 29/05/2021	| [Modulo configuración Empresa ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/16)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.3.png)	|
 
 
 
