@@ -1,0 +1,1 @@
+La metodología que se adecua a nuestro tiempo estipulado y por su facilidad de trabajo es la metodología Scrum la cual se explicara a continuación del documento presentado.
