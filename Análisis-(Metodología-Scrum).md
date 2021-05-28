@@ -388,3 +388,99 @@ Se presentada el desarrollo de los sprint por medio de una grafica donde se pued
 [Grafica de desarrollo](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/Documentos/Grafica%20de%20avances%20de%20sprints.docx)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Grafica/grafica.png)
+
+## Presentación de fotografías del ambiente desarrollado
+
+Se presentara el ambiente de desarrollo por medio de fotografías donde se mostraran  las diferentes ventanas del software desarrollado.
+#
+**Ventana de proveedores**
+
+[Proveedores](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/PROVEEDORES)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-38-43.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-39-18.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-39-29.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-39-43.png)
+
+**Ventana de reportes**
+
+[Reportes](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/REPORTES)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/REPORTES/Captura%20de%20pantalla%20de%202021-05-20%2016-40-06.png)
+
+**Ventana de Servicios**
+
+[Servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/SERVICIOS)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/SERVICIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-40-32.png)
+
+**Ventana de usuarios**
+
+[Usuarios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/USUARIOS)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/USUARIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-40-58.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/USUARIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-41-29.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/USUARIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-41-45.png)
+
+**Ventana de ventas**
+
+[Ventas](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/VENTAS)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/VENTAS/Captura%20de%20pantalla%20de%202021-05-20%2016-42-02.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/VENTAS/Captura%20de%20pantalla%20de%202021-05-20%2016-42-43.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/VENTAS/Captura%20de%20pantalla%20de%202021-05-20%2016-43-00.png)
+
+**Ventana de articulos**
+
+[Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/articulos)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-27-38.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-28-08.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-28-35.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-28-56.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-29-10.png)
+
+**Ventana de cliente**
+
+[Cliente](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/cliente)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/cliente/Captura%20de%20pantalla%20de%202021-05-20%2016-32-55.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/cliente/Captura%20de%20pantalla%20de%202021-05-20%2016-33-31.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/cliente/Captura%20de%20pantalla%20de%202021-05-20%2016-33-57.png)
+
+**Ventana de compras**
+
+[Compras](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/compras)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-34-19.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-34-46.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-35-07.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-35-36.png)
+
+**Ventana de configuración**
+
+[Configuracion](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/configuracion)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/configuracion/Captura%20de%20pantalla%20de%202021-05-20%2016-36-42.png)
+
+**Ventana de inventario**
+
+[Inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/inventario)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-37-16.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-37-41.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-38-00.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-38-26.png)
+
+**Ventana de menu**
+
+[Menu](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa)
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/Captura%20de%20pantalla%20de%202021-05-20%2016-45-21.png)
+
+
+
+
+
+
+
