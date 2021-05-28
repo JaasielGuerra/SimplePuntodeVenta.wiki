@@ -13,7 +13,7 @@
 * [Calendario de revisiones](#Calendario)
 * [Cronograma de actividades](#Cronograma )
 * [Personal y roles del proyecto](#Personal)
-* [Artefactos](#Artefactos)
+* [Análisis](#ANALISIS)
 #
 
 <a name="DESCRIPCION"/>
@@ -68,11 +68,11 @@ Se selecciono la metodología Scrum por la rapidez de desarrollo ya que las acti
 
 **Descripción**
 #
-Se presenta la descripcion de los temas a desarrollar en el proyecto.
+Se presenta la descripcion de las funcionalidades a desarrollar en el proyecto.
 #
 <a name="DERCS"/>
 
-**DERCAS**
+**Funcionalidades**
 #
 
 |**Funcionalidad**|**Descripción**|
@@ -282,3 +282,60 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 |  Jaasiel Guerra	| 48349579  	| Product Owner|
 |  Jaasiel Guerra 	| 48349579  	| Desarrollador|
 #
+
+## ` `Análisis <a name="ANALISIS"/>
+
+
+Se describen las funcionalidades del sofware y las funcionalidades que se tubieron por mi persona a la hora del desarrollo del sistema de inventario en el proyecto.
+
+Informacion del proyecto
+  - descripción de sprint
+ Sprints
+ 
+ Incremento del proyecto
+ 
+ Graficas y registro avance
+ 
+
+### Pila de Sprint
+
+se presenta presenta los requisitos a desarrollar en el sistema y las responsabilidades que se deben cumplir para el correcto desarrollo de la metodología Scrum.
+
+Responsabilidades del Product Owner
+
+ - Supervisa el cumplimiento de actividades desarrolladas
+ - Crea las actividades a seguir durante el desarrollo
+ - Supervisa el desarrollo del Scrum Manager
+ - Supervisa el desarrollo del documento
+ - Realiza las correcciones necesarias en el análisis
+
+Responsabilidades del Scrum Manager
+
+ - Supervisa el cumplimiento de las actividades implantadas
+ - Desarrolla el análisis del proyecto
+ - Asigna las fechas y las actividades a desarrollar
+ - supervisa a los desarrolladores 
+ - Crea y modifica actividades 
+
+Responsabilidades del desarrollador
+
+ - Desarrolla el software
+ - Cumple con las actividades dispuestas
+ - Soluciona las dudas del Scrum Manager
+ - Desarrolla los diagramas y ayuda en el desarrollo del análisis
+
+
+## Cuadros sobre el desarrollo del proyecto.
+
+Sprint#1
+
+Fecha: 17/05/2021
+|   ID	|  ACTIVIDADES 	|   DESCRIPCION	|   TIPO	|   ASIGNADOS	|   ESTADO	|
+|---	|---	|---	|---	|---	|---	|
+|  1 	|   CRUD Articulos	| El objetivo de esta tarea es realizar el CRUD completo del formulario de articulo, Debe crearse un controlador reutilizable para poder usarlo en otros modulos que necesiten la funcionalidad	|  Prioridad alta 	|   Jaasiel Guerra	|   FINALIZADO	|
+|   2	|   CRUD ubicaciones	| Persistencia del catalogo de ubicaciones, esta tabla define el lugar donde va estar ubicado cada articulo, estante, caja, etc...  	|   Prioridad normal	|   Jaasiel Guerra	|   FINALIZADO	|
+|   3	|   CRUD categorias	|  Realizar CRUD del catalogo 	|   Prioridad normal	|  Jaasiel Guerra 	|   FINALIZADO	|
+|   4	|   CRUD marcas	|   Esta tarea comprender la realizacion de un CRUD del catalogo de marcas	|   Prioridad normal	|   Jaasiel Guerra 	|  FINALIZADO  	|
+|   5	|   Hacer Interfaces de usuario	|    ventas, articulos, inventario, compras, clietes, proveedores, servicios, usuarios, empresa	|   Prioridad normal	|   Jaasiel Guerra	|  FINALIZADO 	|
+|   6	|  Realización ER 	| Registros Obligatorios (fecha_commit, hora_commit, estatus, usuario) por tabla. Ventas, Artpiculos, Inventario, Compras, Clientes, Proveedores, Servicios, Usuarios, Empresa  	|   Prioridad alta	|   Jaasiel Guerra	|   FINALIZADO 	|
+|   7	|   Documento de anteproyecto	|   Lo que debo hacer documento formal donde declare todo lo que va llevar el - - proyecto, modulos, caracteristicas, reportes, bocetos... calendario de entregables, Poner al final cuanto va costar, 40 sin poner puntos, Subir proyecto a GitHub, Datos descritos de la propuesta, Descripcion de modulos, Reportes, Bocetos de conceptos UI, Calendario de actividades, Ultimos datos (percio y responsables)	|Prioridad alta documentation   	|   Jaasiel Guerra	|   	FINALIZADO |
