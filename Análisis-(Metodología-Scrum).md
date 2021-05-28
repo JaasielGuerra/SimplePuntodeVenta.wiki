@@ -1,16 +1,39 @@
+# Indice
+* [Descripción de la metodología de trabajo](#DESCRIPCION)
+    - [Introduccion](#INTRODUCCION)
+    - [Proposito del proyecto](#PROPO)
+    - [Alcance](#alcance)
+* [Metodologia seleccionada](#METODOLOGIAESCO)
+    - [Metodología Scrum](#SCRUM)
+    - [Por que se selecciono la metodología Scrum](#PORQ)
+* [Descripción General del proyecto](#Generalproyec)
+    - [Descripcion](#DESCRIP)
+    - [DERCAS](#DERCS) 
+    - [Valor de trabajo](#VALORES)
+* [Calendario de revisiones](#Calendario)
+* [Calendario de actividades](#Actividades)
+* [Personal y roles del proyecto](#Proyecto)
+* [Artefactos](#Artefactos)
+#
+
+<a name="DESCRIPCION"/>
 
 ## Descripción de la metodología de trabajo
 #
+<a name="Introduccion"/>
 
 **Introduccion**
 #
 Este documentos presenta el análisis que se a desarrollado para la aplicación de control de inventario donde se puede llevar el control del producto ingresado, poder llevar una bitácora del inventario, control de los usuarios, reportes de ventas de los empleados para un mejor manejo de los procesos.
 
 #
+<a name="PROPO"/>
+
 **Propósito del proyecto**
 #
 Tener un control del inventario, ingresos y egresos de artículos al inventario, ventas de servicios y generar reportes de todas estas transacciones, así tener un mejor control en el ambiente laboral de la Empresa.
 #
+<a name="Alcance"/>
 
 **Alcance**
 #
@@ -19,25 +42,38 @@ Tener un control del inventario, ingresos y egresos de artículos al inventario,
 1. Generación de reportes.
 1. Crear una interfaz amigable para el usuario.
 #
+<a name="METODOLOGIAESCO"/>
 
 ## Metodología escogida
 #
 La metodología que se adecua a nuestro tiempo estipulado y por su facilidad de trabajo es la metodología Scrum la cual se explicara a continuación del documento presentado.
 #
+<a name="SCRUM"/>
+
 **Metodología Scrum**
 #
 Es un marco que nos permite el trabajo entre equipo donde se trabaja por medio de cronograma de actividades del proyecto seleccionado dividido en actividades o Sprints con el objetivo de ir revisando y poder mejorar la fase del anterior el cual se va revisando el trabajo validado de la anterior semana, por lo cual la metodología scrum se centra en ajustar los resultados y responder a las exigencias reales.
 #
+<a name="PORQ"/>
+
 **Por que se selecciono la metodología Scrum**
 #
 Se selecciono la metodología Scrum por la rapidez de desarrollo ya que las actividades se desarrollan mas rápido por que se tiene un limite de tiempos para el manejo de actividades y se deben cumplir además que la metodología se adecua a la forma de trabajar en el ambiente de desarrollo.
 #
+<a name="Generalproyec"/>
+
 # ******Descripción General del proyecto****** 
-**Descripcion**
+#
+<a name="DESCRIP"/>
+
+**Descripción**
 #
 Se presenta la descripcion de los temas a desarrollar en el proyecto.
 #
+<a name="DERCS"/>
 
+**DERCAS**
+#
 |**Funcionalidad**|**Descripción**|
 | :- | :- |
 |Control del inventario|<p>Gestionar inventario de artículos, cantidad en existencia, ajustar existencia, control de movimientos,</p><p>entradas, salidas, devoluciones al inventario entre otras transacciones</p>|
@@ -55,6 +91,8 @@ Se presenta la descripcion de los temas a desarrollar en el proyecto.
 
 ![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.002.png) ![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.003.png)
 #
+<a name="VALORES"/>
+
 **Valores de trabajo**
 #
 Los valores que se practican son los que se desarrollan en el proyecto.
@@ -64,6 +102,8 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 4. Conocimiento 
 6. visibilidad
 #
+<a name="Calendario"/>
+
 # ******Calendario de revisiones****** 
 #
 |  Fecha 	| Version  	| Descripcion  	|
