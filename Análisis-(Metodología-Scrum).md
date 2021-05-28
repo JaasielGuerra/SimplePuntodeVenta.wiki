@@ -150,58 +150,33 @@ Los siguientes bocetos son solo un concepto, estas vistas pueden cambiar cuando 
 
 Menú principal
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.004.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.004.png)
 
 Menú módulo artículo
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.005.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.005.png)
 
 Menú módulo compras
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.006.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.006.png)
 
 Configuración Empresa
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.007.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.007.png)
 
 Menú reportes del sistema
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.008.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.008.png)
 
 Módulo de ventas
 
 
-![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.009.png)
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.009.png)
 
 1. **ENTREGABLES**
 
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/entregables.png)
 
-|**Actividades**|**Mayo**|
-| :- | :-: |
-||**Semana 2**|**Semana 3**|**Semana 4**|
-||**1**|**2**|**3**|**4**|**5**|**6**|**7**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|
-|Realización de modelo ER||||||||||||||||||||||
-|Hacer Interfaces de usuario||||||||||||||||||||||
-|CRUD marcas||||||||||||||||||||||
-|CRUD Categorías||||||||||||||||||||||
-|CRUD Ubicaciones||||||||||||||||||||||
-|CRUD artículos||||||||||||||||||||||
-|Modulo inventario||||||||||||||||||||||
-|CRUD Clientes||||||||||||||||||||||
-|Realizar venta contado||||||||||||||||||||||
-|Realzar venta crédito||||||||||||||||||||||
-|Consulta de venta y cancelación||||||||||||||||||||||
-|Manejo Créditos clientes||||||||||||||||||||||
-|CRUD proveedores||||||||||||||||||||||
-|Módulo de compras||||||||||||||||||||||
-|Modulo configuración Empresa||||||||||||||||||||||
-|Manejo compras crédito||||||||||||||||||||||
-|Módulo de servicios||||||||||||||||||||||
-|Ventas de servicios||||||||||||||||||||||
-|Módulo de usuarios||||||||||||||||||||||
-|Reportes||||||||||||||||||||||
-
-**NOTA: Las actividades descritas antes están sujetas a cambios de fecha.**
 
 1. **RESPONSABLES**
 
