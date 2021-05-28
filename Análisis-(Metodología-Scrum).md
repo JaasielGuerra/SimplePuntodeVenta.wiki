@@ -339,3 +339,18 @@ Fecha: 17/05/2021
 |   5	|   Hacer Interfaces de usuario	|    ventas, articulos, inventario, compras, clietes, proveedores, servicios, usuarios, empresa	|   Prioridad normal	|   Jaasiel Guerra	|  FINALIZADO 	|
 |   6	|  Realización ER 	| Registros Obligatorios (fecha_commit, hora_commit, estatus, usuario) por tabla. Ventas, Artpiculos, Inventario, Compras, Clientes, Proveedores, Servicios, Usuarios, Empresa  	|   Prioridad alta	|   Jaasiel Guerra	|   FINALIZADO 	|
 |   7	|   Documento de anteproyecto	|   Lo que debo hacer documento formal donde declare todo lo que va llevar el - - proyecto, modulos, caracteristicas, reportes, bocetos... calendario de entregables, Poner al final cuanto va costar, 40 sin poner puntos, Subir proyecto a GitHub, Datos descritos de la propuesta, Descripcion de modulos, Reportes, Bocetos de conceptos UI, Calendario de actividades, Ultimos datos (percio y responsables)	|Prioridad alta documentation   	|   Jaasiel Guerra	|   	FINALIZADO |
+
+Sprint#2
+
+Fecha: 22/05/2021
+
+|   ID	|  ACTIVIDADES 	|   DESCRIPCION	|   TIPO	|   ASIGNADOS	|   ESTADO	|
+|---	|---	|---	|---	|---	|---	|
+|  1 	|   Módulo de compras	| crear un trigger que por cada detalle que se inserte, se sume el inventario y se registre movimiento de entrada en kardex con motivo de realizacion de compra con No. compra, crear un trigger que por cada detalle que se actualice, se reste el inventario y registre una salida en kardex con motivo de cancelacion de compra con No. compra|  Prioridad alta 	|   Jaasiel Guerra	|   FINALIZADO	|
+|   2	|   CRUD proveedores	| Realizar el CRUD completo para el catalogo de proveedores|   Prioridad normal	|   Jaasiel Guerra	|   FINALIZADO	|
+|   3	|   Manejo Créditos clientes	|  Realizar el CRUD completo para el catalogo de proveedores 	|   Prioridad normal	|  Jaasiel Guerra 	|   FINALIZADO	|
+|   4	|   Consultar venta y cancelacion	|   Esta tarea comprender la realizacion de un CRUD del catalogo de marcas	|   Prioridad normal	|   Jaasiel Guerra 	|  FINALIZADO  	|
+|   5	|   Venta al credito		|    crear un trigger que por cada detalle que se inserte, se reste el inventario y se registre movimiento de salida en kardex con motivo de realizacion de venta con No. Venta crear un trigger que por cada detalle que se actualice, se sume el inventario y registre una devolucion en kardex con motivo de cancelacion de venta con no. venta	|   Prioridad media	|   Jaasiel Guerra	|  FINALIZADO 	|
+|   6	| Venta al contado		| crear un trigger que por cada detalle que se inserte, se reste el inventario y se registre movimiento de salida en kardex con motivo de realizacion de venta con No. Venta crear un trigger que por cada detalle que se actualice, se sume el inventario y registre una devolucion en kardex con motivo de cancelacion de venta con no. venta 	|   Prioridad alta	|   Jaasiel Guerra	|   FINALIZADO 	|
+|   7	|   CRUD clientes	|   Realizar un CRUD completo para el catálogo de clientes |Prioridad normal	|   Jaasiel Guerra	|   	FINALIZADO |
+|   8	|  Modulo inventario	|  Las tareas que deben cumplirse son: consultar inventario, Ajustar inventario, Consultar movimiento del inventario La consulta del inventario debe contener los siguientes filtros, La busqueda de los siguientes filtros deben ser usando precedimientos mysql, FIltrar por rango de fecha, Buscar movimiento de un articulo (por nombre o descripcion), Suma de totales de inventario usando funciones |Prioridad alta	|   Jaasiel Guerra	|   	FINALIZADO |
