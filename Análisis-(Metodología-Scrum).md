@@ -364,3 +364,25 @@ Fecha: 29/05/2021
 |  1 	|   Modulo de servicios	| Funcionalidad completa para el modulo, Realizar registro de un servicio, Actualizacion de servicio, Busqueda de servicio por descripcion, nota: usar funciones mysql	|  Prioridad alta 	|   Jaasiel Guerra	|   FINALIZADO	|
 |   2	|   Manejo compras crédito	| Funcionalidad para llevar comprar al credito trigger que por cada insert, se registre en el historial de abono de proveedor, Realizar la compra y registro al credito, Realizar abonos a una compra, Ver abonos, Imprimir comprobante por cada abono 	|   Prioridad media	|   Jaasiel Guerra	|   FINALIZADO	|
 |   3	|   Modulo configuración Empresa	|  Modulo destinado para configuracion de datos de la empresa, Cargar logo, registrar datos, Guardar o actualizar datos 	|   Prioridad media	|  Jaasiel Guerra 	|   FINALIZADO	|
+
+## Desarrollo de sprints
+
+Los Sprint desarrollados fueron 3 los cuales se describirá el tiempo en que se desarrollaron los Sprint.
+
+Sprint#1
+
+El desarrollo del sprint 1 fue de 13 días el cual empezó el 2 de mayo y culmino el 15/05/2021 donde se desarrollaron 7 actividades que ya se mostraron y sus respectivas descripciones.
+
+Sprint#2
+
+El desarrollo del sprint 2 fue de 6 días el cual empezó en la tercera semana de mayo y culmino el 22/05/2021 donde se desarrollaron 8 actividades que ya se mostraron y sus respectivas descripciones.
+
+Sprint#3
+
+el desarrollo del sprint 3 fue de 7 días el cual empezó en la cuarta semana de mayo y culmino el 29/05/2021 donde se desarrollaron 7 actividades que ya se mostraron y sus respectivas descripciones.
+
+## Grafica de desarrollo de los Sprints
+
+Se presentada el desarrollo de los sprint por medio de una grafica donde se puede observar el desarrollo que tuvieron los sprint durante el tiempo estipulado en el desarrollo del software. 
+
+![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Grafica/grafica.png)
