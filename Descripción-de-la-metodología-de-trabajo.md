@@ -13,8 +13,9 @@ Tener un control del inventario, ingresos y egresos de artículos al inventario,
 
 **Alcance**
 #
-1. Desarrollar una aplicación donde podamos tener el control de los artículos en la empresa.
-1. Poder tener una bitácora de movimientos del inventario.
+1. Desarrollar una aplicación para el control de inventario y venta de servicios de un car audio.
+1. Bitácora de movimientos del inventario.
+1. Generación de reportes.
 1. Crear una interfaz amigable para el usuario.
 #
 
