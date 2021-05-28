@@ -246,11 +246,11 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 #
 <a name="Cronograma"/>
 
-## ` `Cronograma de actividades
+## Cronograma de actividades
 
 
 
-|  Fechas	    | Actividad  | Foto 	| ISSUE |
+|  Fechas	    | Actividad  | Ilustración 	| ISSUE |
 |---	        |---	     |---	            |---| 
 |  Sprint#1 17/05/2021	| [CRUD Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/7)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint1.png)	| [CRUD Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/4d772977436da6fd5d0cafd02d33ecdaea04123e) |
 |  Sprint#1 17/05/2021	| [CRUD ubicaciones](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/6)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint2.png)	| [CRUD ubicaciones](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/297b2a9343e55f508493e06c89f7ce9f448f8150) |
