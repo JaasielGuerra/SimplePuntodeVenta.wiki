@@ -6,7 +6,7 @@
 * [Metodologia seleccionada](#METODOLOGIAESCO)
     - [Metodología Scrum](#SCRUM)
     - [Por que se selecciono la metodología Scrum](#PORQ)
-* [Descripción General del proyecto](#Generalproyec)
+* [Pla de trabajo](#Generalproyec)
     - [Descripcion](#DESCRIP)
     - [Funcionalidades](#Funcionalidades) 
     - [Valor de trabajo](#VALORES)
@@ -22,7 +22,7 @@
 #
 <a name="Introduccion"/>
 
-**Introduccion**
+**Introducción**
 #
 Este documentos presenta el análisis que se a desarrollado para la aplicación de control de inventario donde se puede llevar el control del producto ingresado, poder llevar una bitácora del inventario, control de los usuarios, reportes de ventas de los empleados para un mejor manejo de los procesos.
 
@@ -62,7 +62,7 @@ Se selecciono la metodología Scrum por la rapidez de desarrollo ya que las acti
 #
 <a name="Generalproyec"/>
 
-# ******Descripción General del proyecto****** 
+# ******Plan de trabajo***** 
 #
 <a name="DESCRIP"/>
 
