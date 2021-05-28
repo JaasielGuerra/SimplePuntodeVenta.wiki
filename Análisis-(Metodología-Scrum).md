@@ -62,7 +62,7 @@ Se selecciono la metodología Scrum por la rapidez de desarrollo ya que las acti
 #
 <a name="Generalproyec"/>
 
-# ******Plan de trabajo***** 
+# *****Plan de trabajo***** 
 #
 <a name="DESCRIP"/>
 
