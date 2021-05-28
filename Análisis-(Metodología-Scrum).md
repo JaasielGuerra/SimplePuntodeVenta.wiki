@@ -385,4 +385,6 @@ el desarrollo del sprint 3 fue de 7 días el cual empezó en la cuarta semana de
 
 Se presentada el desarrollo de los sprint por medio de una grafica donde se puede observar el desarrollo que tuvieron los sprint durante el tiempo estipulado en el desarrollo del software. 
 
+[Grafica de desarrollo](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/Documentos/Grafica%20de%20avances%20de%20sprints.docx)
+
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Grafica/grafica.png)
