@@ -8,7 +8,7 @@
     - [Por que se selecciono la metodología Scrum](#PORQ)
 * [Descripción General del proyecto](#Generalproyec)
     - [Descripcion](#DESCRIP)
-    - [DERCAS](#DERCS) 
+    - [Funcionalidades](#Funcionalidades) 
     - [Valor de trabajo](#VALORES)
 * [Calendario de revisiones](#Calendario)
 * [Cronograma de actividades](#Cronograma )
@@ -70,7 +70,7 @@ Se selecciono la metodología Scrum por la rapidez de desarrollo ya que las acti
 #
 Se presenta la descripcion de las funcionalidades a desarrollar en el proyecto.
 #
-<a name="DERCS"/>
+<a name="Funcionalidades"/>
 
 **Funcionalidades**
 #
