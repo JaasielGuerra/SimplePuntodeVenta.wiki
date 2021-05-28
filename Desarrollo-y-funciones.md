@@ -1,1 +1,0 @@
-Se explica las fases del proyecto y las funciones de los integrantes para una mejor explicación al cliente.
