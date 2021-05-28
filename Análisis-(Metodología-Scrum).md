@@ -354,3 +354,13 @@ Fecha: 22/05/2021
 |   6	| Venta al contado		| crear un trigger que por cada detalle que se inserte, se reste el inventario y se registre movimiento de salida en kardex con motivo de realizacion de venta con No. Venta crear un trigger que por cada detalle que se actualice, se sume el inventario y registre una devolucion en kardex con motivo de cancelacion de venta con no. venta 	|   Prioridad alta	|   Jaasiel Guerra	|   FINALIZADO 	|
 |   7	|   CRUD clientes	|   Realizar un CRUD completo para el catálogo de clientes |Prioridad normal	|   Jaasiel Guerra	|   	FINALIZADO |
 |   8	|  Modulo inventario	|  Las tareas que deben cumplirse son: consultar inventario, Ajustar inventario, Consultar movimiento del inventario La consulta del inventario debe contener los siguientes filtros, La busqueda de los siguientes filtros deben ser usando precedimientos mysql, FIltrar por rango de fecha, Buscar movimiento de un articulo (por nombre o descripcion), Suma de totales de inventario usando funciones |Prioridad alta	|   Jaasiel Guerra	|   	FINALIZADO |
+
+Sprint#3
+
+Fecha: 29/05/2021
+
+|   ID	|  ACTIVIDADES 	|   DESCRIPCION	|   TIPO	|   ASIGNADOS	|   ESTADO	|
+|---	|---	|---	|---	|---	|---	|
+|  1 	|   Modulo de servicios	| Funcionalidad completa para el modulo, Realizar registro de un servicio, Actualizacion de servicio, Busqueda de servicio por descripcion, nota: usar funciones mysql	|  Prioridad alta 	|   Jaasiel Guerra	|   FINALIZADO	|
+|   2	|   Manejo compras crédito	| Funcionalidad para llevar comprar al credito trigger que por cada insert, se registre en el historial de abono de proveedor, Realizar la compra y registro al credito, Realizar abonos a una compra, Ver abonos, Imprimir comprobante por cada abono 	|   Prioridad media	|   Jaasiel Guerra	|   FINALIZADO	|
+|   3	|   Modulo configuración Empresa	|  Modulo destinado para configuracion de datos de la empresa, Cargar logo, registrar datos, Guardar o actualizar datos 	|   Prioridad media	|  Jaasiel Guerra 	|   FINALIZADO	|
