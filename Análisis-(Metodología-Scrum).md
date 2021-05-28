@@ -74,6 +74,7 @@ Se presenta la descripcion de los temas a desarrollar en el proyecto.
 
 **DERCAS**
 #
+
 |**Funcionalidad**|**Descripción**|
 | :- | :- |
 |Control del inventario|<p>Gestionar inventario de artículos, cantidad en existencia, ajustar existencia, control de movimientos,</p><p>entradas, salidas, devoluciones al inventario entre otras transacciones</p>|
@@ -90,6 +91,136 @@ Se presenta la descripcion de los temas a desarrollar en el proyecto.
 |Control de usuarios|Gestionar usuarios y permisos de acceso a los módulos.|
 
 ![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.002.png) ![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.003.png)
+
+
+
+
+1. **MÓDULOS FUNCIONALES**
+
+Se detallen los módulos y las funcionalidades contenidas dentro de cada uno:
+
+
+|**Módulo**|**Funciones**|
+| :- | :- |
+|Ventas|<p>a. Realizar ventas al contado, descontar inventario y registrar movimiento.</p><p>b. Realizar ventas al crédito a un cliente en específico, cargarlo a su cuenta y demás procesos.</p><p>c. Buscar un producto ya sea por código o descripción e ingresarlo al detalle de venta.</p><p>d. Ver el reporte de ventas por tipo, rango de fecha o estado.</p><p>e. Impresión de ticket de cobro, o reimpresión desde el reporte de ventas realizadas.</p><p>f. Poder cancelar ventas y hacer</p><p>una devolución al inventario.</p>|
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.002.png)
+
+||<p>**g.** Guardar ventas que no se han realizado	como	pendientes,</p><p>para su posterior realización</p>|
+| :- | :- |
+|Artículos|<p>a. Creación de nuevos artículos incluyendo su marca y poder asignarlos a una categoría, seleccionar en donde va estar ubicado</p><p>b. Consultar el catálogo de artículos registrados y poder filtrarlo por código, marca, categoría, ubicación</p><p>c. Administración de marcas, categorías y ubicaciones</p><p>d. Dar de baja a un artículo</p>|
+|Inventario|<p>a. Consulta      de      inventario      y</p><p>búsqueda    de    inventario    de algún artículo.</p><p>b. Ver total de inventario, costo y ganancia de todo el inventario.</p><p>c. Poder realizar el ajuste de</p><p>inventario  de  algún  artículo  en específico,  este  debe  poder  ser buscado       por       código       o descripción.</p><p>d. Reporte de los movimientos realizados en el inventario, entradas, salidas, devoluciones, ajustes, poder filtrar por rango de</p><p>fecha o buscar el movimiento de un artículo en específico.</p>|
+|Compras|<p>a. Realizar ingreso de factura de</p><p>compra al contado, dar ingreso al inventario y registrar movimientos.</p><p>b. Realizar ingreso de factura al contado, demás procesos involucrados en el inventario.</p><p>c. Consulta de facturas de</p><p>compras      y      búsqueda      por número de factura.</p><p>d. Cancelar una compra realizada</p><p>y dar salida de cada detalle en el inventario.</p>|
+|Clientes|<p>a. Creación de nuevos clientes.</p><p>b. Consulta de clientes y búsqueda</p><p>por nombre.</p>|
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.002.png)
+
+||<p>c. Administrar créditos que se le han dado al cliente</p><p>d. Abono	e	impresión	de comprobante</p><p>e. Dar de baja a un cliente</p>|
+| :- | :- |
+|Proveedores|<p>a. Registrar proveedores.</p><p>b. Consultar a los proveedores registrados y buscarlos por nombre.</p><p>c. Control de abonos a facturas al</p><p>crédito de un proveedor.</p><p>d. Impresión de comprobante de</p><p>abono.</p>|
+|Servicios|<p>a. Registro de nuevos servicios con tres diferentes precios para la venta.</p><p>b. Consulta de servicios y búsqueda por descripción</p><p>c. Dar de baja a un servicio.</p>|
+|Usuarios|<p>a. Registrar usuarios y asignación de privilegio.</p><p>b. Registro de privilegios y asignación de permiso de acceso a los módulos.</p><p>c. Dar de baja a un usuario o un</p><p>permiso.</p>|
+|Empresa|<p>**a.** Registro	de	los	datos	de	la</p><p>Empresa	para	personalizar reportes, comprobantes o ticket.</p>|
+
+
+1. **REPORTES**
+
+Los reportes que el software generará se detallan a continuación:
+
+
+|**Reporte**|**Descripción**|
+| :- | :- |
+|Inventario|<p>Reporte de inventario de todos los artículos activos, pueden ser filtrados</p><p>por marca o categoría.</p>|
+|Estado de cuenta|Reporte de estado de cuenta de un cliente en específico.|
+|Ventas|Reporte de ventas realizadas en un rango de fecha especificado.|
+|Compras|Reporte de compras realizadas en un rango de fecha especificado.|
+|Créditos pendientes|Reporte de clientes que tiene créditos pendientes y su respectivo saldo.|
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.002.png)
+
+|Inventario bajo|Reporte de los artículos que están bajos en inventario.|
+| :- | :- |
+|Catálogo de artículos|<p>Reporte	de	catálogo	de	artículos</p><p>registrados en el sistema, puede ser filtrado por marca, categoría y estado.</p>|
+|Ganancias|Reporte de las ganancias obtenidas de las ventas realizadas.|
+|Movimientos|<p>Reporte	de	movimientos	del inventario,		puede	ser	filtrado	por</p><p>rango de fecha y/o por artículo.</p>|
+
+1. **CONCEPTOS UI**
+
+Los siguientes bocetos son solo un concepto, estas vistas pueden cambiar cuando el software se desarrolle.
+
+Menú principal
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.004.png)
+
+Menú módulo artículo
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.005.png)
+
+Menú módulo compras
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.006.png)
+
+Configuración Empresa
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.007.png)
+
+Menú reportes del sistema
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.008.png)
+
+Módulo de ventas
+
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.009.png)
+
+1. **ENTREGABLES**
+
+
+|**Actividades**|**Mayo**|
+| :- | :-: |
+||**Semana 2**|**Semana 3**|**Semana 4**|
+||**1**|**2**|**3**|**4**|**5**|**6**|**7**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|
+|Realización de modelo ER||||||||||||||||||||||
+|Hacer Interfaces de usuario||||||||||||||||||||||
+|CRUD marcas||||||||||||||||||||||
+|CRUD Categorías||||||||||||||||||||||
+|CRUD Ubicaciones||||||||||||||||||||||
+|CRUD artículos||||||||||||||||||||||
+|Modulo inventario||||||||||||||||||||||
+|CRUD Clientes||||||||||||||||||||||
+|Realizar venta contado||||||||||||||||||||||
+|Realzar venta crédito||||||||||||||||||||||
+|Consulta de venta y cancelación||||||||||||||||||||||
+|Manejo Créditos clientes||||||||||||||||||||||
+|CRUD proveedores||||||||||||||||||||||
+|Módulo de compras||||||||||||||||||||||
+|Modulo configuración Empresa||||||||||||||||||||||
+|Manejo compras crédito||||||||||||||||||||||
+|Módulo de servicios||||||||||||||||||||||
+|Ventas de servicios||||||||||||||||||||||
+|Módulo de usuarios||||||||||||||||||||||
+|Reportes||||||||||||||||||||||
+
+**NOTA: Las actividades descritas antes están sujetas a cambios de fecha.**
+
+1. **RESPONSABLES**
+
+**Jaasiel Ebiezer Guerra González**
+
+Responsable de la ejecución del proyecto
+
+
+**Estuardo Alberto Villatoro Gómez**
+
+Validación y calificación del proyecto
+
+![](Aspose.Words.150121b2-3c49-411f-87e7-580cc4fbed5e.010.png)
+
+1. **PRECIO**
+
+
+
+**El precio de este proyecto es 40.**
 #
 <a name="VALORES"/>
 
@@ -119,7 +250,7 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 
 
 
-|  Sprints 	    | Actividad  |  Screenshot  	| ISSUE |
+|  Fechas	    | Actividad  | Foto 	| ISSUE |
 |---	        |---	     |---	            |---| 
 |  Sprint#1 17/05/2021	| [CRUD Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/7)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint1.png)	| [CRUD Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/4d772977436da6fd5d0cafd02d33ecdaea04123e) |
 |  Sprint#1 17/05/2021	| [CRUD ubicaciones](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/6)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint2.png)	| [CRUD ubicaciones](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/297b2a9343e55f508493e06c89f7ce9f448f8150) |
@@ -128,17 +259,17 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 |  Sprint#1 17/05/2021	| [Hacer Interfaces de usuario](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/3)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint5.png)	|[Hacer Interfaces de usuario](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/57278743889add2a0be499cb864efb0932434729) |
 |  Sprint#1 17/05/2021	| [Realización ER](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/2)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint6.png)	|[Realización ER](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/ER/ER.png)|
 |  Sprint#1 17/05/2021	| [Documento de anteproyecto](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/1)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint1/sprint7.png)	|[Documento de anteproyecto](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/Documentos/Propuesta%20Proyecto.pdf) |
-|  Sprint#2 22/05/2021	| [Módulo de compras ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/15)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.1.png)	| |
-|  Sprint#2 22/05/2021	| [CRUD proveedores ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/14)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.2.png)	| |
-|  Sprint#2 22/05/2021	| [Manejo Créditos clientes](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/13)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.3.png)	| |
-|  Sprint#2 22/05/2021	| [Consultar venta y cancelacion](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/12)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.4.png)	| |
-|  Sprint#2 22/05/2021	| [Venta al credito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/11)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.5.png)	| |
-|  Sprint#2 22/05/2021	| [Venta al contado](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/10)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.6.png)	| |
-|  Sprint#2 22/05/2021	| [CRUD clientes ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/9)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.7.png)	| |
-|  Sprint#2 22/05/2021	| [Modulo inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/8)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.8.png)	| |
-|  Sprint#3 29/05/2021	| [Modulo de servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/18)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.1.png)	| |
-|  Sprint#3 29/05/2021	| [Manejo compras crédito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/17)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.2.png)	| |
-|  Sprint#3 29/05/2021	| [Modulo configuración Empresa ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/16)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.3.png)	| |
+|  Sprint#2 22/05/2021	| [Módulo de compras ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/15)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.1.png)	| [Módulo de compras ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/0d9f0dda525a253861ebed3f9cd9727eea2058ac)|
+|  Sprint#2 22/05/2021	| [CRUD proveedores ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/14)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.2.png)	|[CRUD proveedores ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/4fcc494b102046f9123b935f62784f6486e8e37c) |
+|  Sprint#2 22/05/2021	| [Manejo Créditos clientes](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/13)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.3.png)	|[Manejo Créditos clientes](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/022072947e431ab81e025bf806640bf7562a918f) |
+|  Sprint#2 22/05/2021	| [Consultar venta y cancelacion](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/12)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.4.png)	| [Consultar venta y cancelacion](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/03b75427b82f4a5f5d6e69cc8d7c10a5069af609)|
+|  Sprint#2 22/05/2021	| [Venta al credito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/11)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.5.png)	|[Venta al credito](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/03b75427b82f4a5f5d6e69cc8d7c10a5069af609) |
+|  Sprint#2 22/05/2021	| [Venta al contado](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/10)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.6.png)	|[Venta al contado](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/4107403a4e0d178a2c8613b52a70059cfd70f052) |
+|  Sprint#2 22/05/2021	| [CRUD clientes ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/9)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.7.png)	|[CRUD clientes ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/293d6b948a224138ffdeb65fc3d0cad2154050db) |
+|  Sprint#2 22/05/2021	| [Modulo inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/8)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint2/sprint2.8.png)	|[Modulo inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/af5ff40634e9cffdecab32e3600ff59b49fd5b2d) |
+|  Sprint#3 29/05/2021	| [Modulo de servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/18)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.1.png)	|[Modulo de servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/9b33e484bd02dccb5bb30cda7e3027626cecffca) |
+|  Sprint#3 29/05/2021	| [Manejo compras crédito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/17)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.2.png)	| [Manejo compras crédito](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/f35927114096be218b9efeea0b112497ee2c0465)|
+|  Sprint#3 29/05/2021	| [Modulo configuración Empresa ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/16)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.3.png)	|  [Modulo configuración Empresa ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/d9fcd4132d00bb4235c6a83647ef26fa31132e96)|
 
 #
 <a name="Personal"/>
