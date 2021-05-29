@@ -306,7 +306,8 @@ Responsabilidades del desarrollador
 
 ## Cuadros sobre el desarrollo del proyecto.
 
-Sprint#1
+Sprint#1 
+[Ver sprint](https://github.com/JaasielGuerra/SimplePuntodeVenta/milestone/1?closed=1)
 
 Fecha: 17/05/2021
 |   ID	|  ACTIVIDADES 	|   DESCRIPCION	|   TIPO	|   ASIGNADOS	|   ESTADO	|
@@ -320,6 +321,7 @@ Fecha: 17/05/2021
 |   7	|   Documento de anteproyecto	|   Lo que debo hacer documento formal donde declare todo lo que va llevar el - - proyecto, modulos, caracteristicas, reportes, bocetos... calendario de entregables, Poner al final cuanto va costar, 40 sin poner puntos, Subir proyecto a GitHub, Datos descritos de la propuesta, Descripcion de modulos, Reportes, Bocetos de conceptos UI, Calendario de actividades, Ultimos datos (percio y responsables)	|Prioridad alta documentation   	|   Jaasiel Guerra	|   	FINALIZADO |
 
 Sprint#2
+[Ver sprint](https://github.com/JaasielGuerra/SimplePuntodeVenta/milestone/2?closed=1)
 
 Fecha: 22/05/2021
 
@@ -335,6 +337,7 @@ Fecha: 22/05/2021
 |   8	|  Modulo inventario	|  Las tareas que deben cumplirse son: consultar inventario, Ajustar inventario, Consultar movimiento del inventario La consulta del inventario debe contener los siguientes filtros, La busqueda de los siguientes filtros deben ser usando precedimientos mysql, FIltrar por rango de fecha, Buscar movimiento de un articulo (por nombre o descripcion), Suma de totales de inventario usando funciones |Prioridad alta	|   Jaasiel Guerra	|   	FINALIZADO |
 
 Sprint#3
+[Ver sprint](https://github.com/JaasielGuerra/SimplePuntodeVenta/milestone/3?closed=1)
 
 Fecha: 29/05/2021
 
