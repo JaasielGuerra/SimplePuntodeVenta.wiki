@@ -245,6 +245,10 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 |  Sprint#3 29/05/2021	| [Modulo de servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/18)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.1.png)	|[Issue#18](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/9b33e484bd02dccb5bb30cda7e3027626cecffca) |
 |  Sprint#3 29/05/2021	| [Manejo compras crédito](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/17)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.2.png)	| [Issue#17](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/f35927114096be218b9efeea0b112497ee2c0465)|
 |  Sprint#3 29/05/2021	| [Modulo configuración Empresa ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/16)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3/sprint3.3.png)	|  [Issue#16 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/d9fcd4132d00bb4235c6a83647ef26fa31132e96)|
+|  Sprint#3 29/05/2021	| [Reportes del sistema ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/21)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint3333.png)	|  [Issue#21 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/475c9180819665840e12d7f58c05e3e6024a3323)|
+|  Sprint#3 29/05/2021	| [Módulo de usuarios ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/20)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint33332.png)	|  [Issue#20 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/2168dfb6d77e5b2cf17d93292ab0c263a55d7d77)|
+|  Sprint#3 29/05/2021	| [Ventas de servicios ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/19)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint333323.png)	|  [Issue#19 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/6bc6b868259f94980894a30a6e8127b9040bf67c)|
+|  Sprint#3 29/05/2021	| [Backup de la base de datos ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/22)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint33332322.png)	|  [Issue#22 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/ebd6003918109861121e4784fc0421dfd8a1e47a)|
 
 #
 <a name="Personal"/>
@@ -339,7 +343,11 @@ Fecha: 29/05/2021
 |  1 	|   Modulo de servicios	| Funcionalidad completa para el modulo, Realizar registro de un servicio, Actualizacion de servicio, Busqueda de servicio por descripcion, nota: usar funciones mysql	|  Prioridad alta 	|   Jaasiel Guerra	|   FINALIZADO	|
 |   2	|   Manejo compras crédito	| Funcionalidad para llevar comprar al credito trigger que por cada insert, se registre en el historial de abono de proveedor, Realizar la compra y registro al credito, Realizar abonos a una compra, Ver abonos, Imprimir comprobante por cada abono 	|   Prioridad media	|   Jaasiel Guerra	|   FINALIZADO	|
 |   3	|   Modulo configuración Empresa	|  Modulo destinado para configuracion de datos de la empresa, Cargar logo, registrar datos, Guardar o actualizar datos 	|   Prioridad media	|  Jaasiel Guerra 	|   FINALIZADO	|
-
+|   4	|   Reportes del sistema	|  Usar en los reportes Invocar reportes con preocedimientos almacenado, https://community.jaspersoft.com/wiki/how-execute-oracle-stored-procedure-jaspersoft-studio-621, https://meezageekyside.blogspot.com/#!/2012/04/jasper-reports-ireport-45-using-oracle.html, https://community.jaspersoft.com/questions/845593/calling-mysql-stored-procedure-invalid-jrmxl
+|   Prioridad media	|  Jaasiel Guerra 	|   FINALIZADO	|
+|   5	|   Módulo de usuarios	|  Integracion del modulo de usuarios al sistema, CRUD de permisos, CRUD de usuarios, Hacer sistema de loguin, Validar permisos a modulos	|   Prioridad media	|  Jaasiel Guerra 	|   FINALIZADO	|
+|   6	|   Ventas de servicios	|  Integracion al modulo de compras, Buscar un servicio por codigo o descripcion, Agregar servicio seleccionando su precio y ponerlo en el detalle de venta, Realizar venta y demas procedimientos... 	|   Prioridad alta	|  Jaasiel Guerra 	|   FINALIZADO	|
+|   7	|   Backup de la base de datos	|  Esto implica el exportado del esquema y la data de la base de datos en un archivo, para poner sistema en produccion|   Prioridad alta	|  Jaasiel Guerra 	|   FINALIZADO	|
 ## Desarrollo de sprints
 
 Los Sprint desarrollados fueron 3 los cuales se describirá el tiempo en que se desarrollaron los Sprint.
