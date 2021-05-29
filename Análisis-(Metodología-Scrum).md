@@ -381,7 +381,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 #
 **Ventana de proveedores**
 
-[Proveedores](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/PROVEEDORES)
+[Proveedores](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/proveedores)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-38-43.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/PROVEEDORES/Captura%20de%20pantalla%20de%202021-05-20%2016-39-18.png)
@@ -390,19 +390,19 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de reportes**
 
-[Reportes](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/REPORTES)
+[Reportes](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/reportes)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/REPORTES/Captura%20de%20pantalla%20de%202021-05-20%2016-40-06.png)
 
 **Ventana de Servicios**
 
-[Servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/SERVICIOS)
+[Servicios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/servicios)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/SERVICIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-40-32.png)
 
 **Ventana de usuarios**
 
-[Usuarios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/USUARIOS)
+[Usuarios](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/usuarios)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/USUARIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-40-58.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/USUARIOS/Captura%20de%20pantalla%20de%202021-05-20%2016-41-29.png)
@@ -410,7 +410,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de ventas**
 
-[Ventas](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/VENTAS)
+[Ventas](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/ventas)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/VENTAS/Captura%20de%20pantalla%20de%202021-05-20%2016-42-02.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/VENTAS/Captura%20de%20pantalla%20de%202021-05-20%2016-42-43.png)
@@ -418,7 +418,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de articulos**
 
-[Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/articulos)
+[Articulos](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/articulos)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-27-38.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/articulos/Captura%20de%20pantalla%20de%202021-05-20%2016-28-08.png)
@@ -428,7 +428,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de cliente**
 
-[Cliente](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/cliente)
+[Cliente](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/clientes)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/cliente/Captura%20de%20pantalla%20de%202021-05-20%2016-32-55.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/cliente/Captura%20de%20pantalla%20de%202021-05-20%2016-33-31.png)
@@ -436,7 +436,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de compras**
 
-[Compras](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/compras)
+[Compras](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/compras)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-34-19.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/compras/Captura%20de%20pantalla%20de%202021-05-20%2016-34-46.png)
@@ -445,13 +445,13 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de configuración**
 
-[Configuracion](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/configuracion)
+[Configuracion](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/empresa)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/configuracion/Captura%20de%20pantalla%20de%202021-05-20%2016-36-42.png)
 
 **Ventana de inventario**
 
-[Inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa/inventario)
+[Inventario](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista/inventario)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-37-16.png)
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/inventario/Captura%20de%20pantalla%20de%202021-05-20%2016-37-41.png)
@@ -460,7 +460,7 @@ Se presentara el sistema de desarrollo por medio de capturas donde se mostraran 
 
 **Ventana de menu**
 
-[Menu](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/fotos/programa)
+[Menu](https://github.com/JaasielGuerra/SimplePuntodeVenta/tree/master/SimplePuntodeVenta/src/main/java/com/guerra/simplepuntodeventa/vista)
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/programa/Captura%20de%20pantalla%20de%202021-05-20%2016-45-21.png)
 
