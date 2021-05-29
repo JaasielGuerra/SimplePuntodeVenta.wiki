@@ -374,7 +374,7 @@ Se presentada el desarrollo de los sprint por medio de una grafica donde se pued
 
 ![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/Grafica/grafica.png)
 
-## Presentación de capturas del sistema desarrollado
+## Presentación del sistema desarrollado
 
 Se presentara el sistema de desarrollo por medio de capturas donde se mostraran  las diferentes ventanas del software desarrollado.
 [La version 1.0 funcional del sistema se encuentra aquí](https://github.com/JaasielGuerra/SimplePuntodeVenta/releases/tag/1.0)
