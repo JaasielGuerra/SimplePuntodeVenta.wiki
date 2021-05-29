@@ -250,10 +250,10 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 |  Sprint#3 29/05/2021	| [Ventas de servicios ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/19)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint333323.png)	|  [Issue#19 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/6bc6b868259f94980894a30a6e8127b9040bf67c)|
 |  Sprint#3 29/05/2021	| [Backup de la base de datos ](https://github.com/JaasielGuerra/SimplePuntodeVenta/issues/22)	|![](https://github.com/JaasielGuerra/SimplePuntodeVenta/blob/master/fotos/sprint33332322.png)	|  [Issue#22 ](https://github.com/JaasielGuerra/SimplePuntodeVenta/commit/ebd6003918109861121e4784fc0421dfd8a1e47a)|
 
-#
+
 <a name="Personal"/>
 
-# ` `******Personal y roles del proyecto****** 
+# Personal y roles del proyecto
 #
 |  Persona 	| Contacto  	| Rol  	|
 |---	|---	|---	|
