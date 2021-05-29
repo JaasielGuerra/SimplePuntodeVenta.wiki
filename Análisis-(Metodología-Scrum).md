@@ -262,7 +262,7 @@ Los valores que se practican son los que se desarrollan en el proyecto.
 |  Jaasiel Guerra 	| 48349579  	| Desarrollador|
 #
 
-## ` `Análisis <a name="ANALISIS"/>
+## Análisis <a name="ANALISIS"/>
 
 
 Se describen las funcionalidades del sofware y las funcionalidades que se tubieron por mi persona a la hora del desarrollo del sistema de inventario en el proyecto.
